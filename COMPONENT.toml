@@ -3,7 +3,7 @@ name = "SigmaOS-emacs-3d-invention-theme-directory"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Emacs 3D invention theme directory — SigmaOS component"
+description = "Emacs 3D invention theme directory"
 upstream = []
 
 [contract]
