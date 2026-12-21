@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-invention-theme-directory Component Wiki
 
-GitHub description is a placeholder; component scope remains unclassified
+Emacs 3D invention theme directory
 
 ## Component contract
 
