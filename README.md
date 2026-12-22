@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-invention-theme-directory
 
-- **Description:** Emacs 3D invention theme directory — SigmaOS component
+- **Description:** Emacs 3D invention theme directory
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~336 non-empty LOC
 - **Tests:** `tests/` present
