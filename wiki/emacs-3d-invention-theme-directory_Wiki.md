@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-invention-theme-directory Component Wiki
 
-Emacs 3D invention theme directory
+Emacs 3D invention theme directory — asset-registry scaffold; theme content implementation pending
 
 ## Component contract
 
